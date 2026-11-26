@@ -11,7 +11,7 @@
 [![CI/CD](https://img.shields.io/badge/CI%2FCD-GitHub%20Actions-2088FF?style=flat-square&logo=githubactions)](https://github.com/features/actions)
 [![License](https://img.shields.io/badge/License-MIT-yellow?style=flat-square)](LICENSE)
 
-[Live Demo](#) · [Quick Start](#-quick-start-with-docker) · [API Docs](#-routes-reference) · [Report Bug](https://github.com/AbiyevNurlan/ecommerce-backend/issues)
+[Quick Start](#-quick-start-with-docker) · [API Docs](#-routes-reference) · [Report Bug](https://github.com/AbiyevNurlan/ecommerce-backend/issues)
 
 </div>
 
