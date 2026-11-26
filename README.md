@@ -8,7 +8,7 @@
 [![Spring Boot](https://img.shields.io/badge/Spring%20Boot-3.5.7-brightgreen?style=flat-square&logo=springboot)](https://spring.io/projects/spring-boot)
 [![PostgreSQL](https://img.shields.io/badge/PostgreSQL-16-blue?style=flat-square&logo=postgresql)](https://www.postgresql.org/)
 [![Docker](https://img.shields.io/badge/Docker-ready-2496ED?style=flat-square&logo=docker)](https://www.docker.com/)
-[![CI/CD](https://img.shields.io/badge/CI%2FCD-GitHub%20Actions-2088FF?style=flat-square&logo=githubactions)](https://github.com/features/actions)
+[![CI](https://github.com/AbiyevNurlan/ecommerce-backend/actions/workflows/ci.yml/badge.svg)](https://github.com/AbiyevNurlan/ecommerce-backend/actions/workflows/ci.yml)
 [![License](https://img.shields.io/badge/License-MIT-yellow?style=flat-square)](LICENSE)
 
 [Quick Start](#-quick-start-with-docker) · [API Docs](#-routes-reference) · [Report Bug](https://github.com/AbiyevNurlan/ecommerce-backend/issues)
